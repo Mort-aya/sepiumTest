@@ -1,31 +1,166 @@
-<!doctype html>
-<html class="no-js" lang="">
-
+<!DOCTYPE html>
+<html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
-  <link rel="stylesheet" href="css/style.css">
-  <meta name="description" content="">
+  <meta charset="UTF-8" />
+  <title>Listing</title>
 
-  <meta property="og:title" content="">
-  <meta property="og:type" content="">
-  <meta property="og:url" content="">
-  <meta property="og:image" content="">
-  <meta property="og:image:alt" content="">
-
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="icon.png">
-
-  <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#fafafa">
+  <link
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+  <link
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.css"
+  />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 
 <body>
 
-  <!-- Add your site or application content here -->
-  <p>Hello world! This is HTML5 Boilerplate.</p>
+<section class="listing">
+  <div class="listing__container">
+    <article class="card js-card">
+      <div class="card__media">
+        <div class="card__slider swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <a data-fancybox="gallery1" href="/img/kitchen.png">
+                <img src="/img/kitchen.png" alt="kitchen" />
+              </a>
+            </div>
+
+            <div class="swiper-slide">
+              <a data-fancybox="gallery1" href="img/2.jpg">
+                <img src="img/2.jpg" alt="" />
+              </a>
+            </div>
+
+            <div class="swiper-slide">
+              <a data-fancybox="gallery1" href="img/3.jpg">
+                <img src="img/3.jpg" alt="" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a data-fancybox="gallery1" href="img/3.jpg">
+                <img src="img/3.jpg" alt="" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a data-fancybox="gallery1" href="img/3.jpg">
+                <img src="img/3.jpg" alt="" />
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a data-fancybox="gallery1" href="img/3.jpg">
+                <img src="img/3.jpg" alt="" />
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Pagination -->
+        <div class="card__pagination swiper-pagination"></div>
+
+        <!-- Arrows -->
+        <button class="card__arrow card__arrow--prev swiper-button-prev">
+          <svg viewBox="0 0 24 24">
+            <path
+                    d="M15 18L9 12L15 6"
+                    stroke="#464646"
+                    stroke-width="2"
+                    fill="none"
+            />
+          </svg>
+        </button>
+
+        <button class="card__arrow card__arrow--next swiper-button-next">
+          <svg viewBox="0 0 24 24">
+            <path
+                    d="M9 6L15 12L9 18"
+                    stroke="#464646"
+                    stroke-width="2"
+                    fill="none"
+            />
+          </svg>
+        </button>
+
+        <!-- Zoom -->
+        <button
+                class="card__zoom"
+                data-fancybox="gallery1"
+                data-src="img/1.jpg"
+        >
+          <svg viewBox="0 0 24 24">
+            <path
+                    d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"
+                    stroke="#464646"
+                    stroke-width="2"
+                    fill="none"
+            />
+          </svg>
+        </button>
+
+        <!-- Overlay -->
+        <div class="card__overlay">Описание товара</div>
+      </div>
+
+      <div class="card__content">
+        <div class="card__sku">Артикул — 4607</div>
+
+        <h3 class="card__title">
+          Угловая бежевая кухня на заказ с матовыми фасадами в современном
+          стиле «Нарцисс»
+        </h3>
+
+        <div class="card__mods">
+          <div class="card__mods-label">Варианты материалов</div>
+
+          <div class="card__mods-list">
+            <button class="card__mod card__mod--active">ПВХ</button>
+            <button class="card__mod">Эмаль</button>
+            <button class="card__mod">Пластик</button>
+            <button class="card__mod">Массив</button>
+          </div>
+        </div>
+
+        <div class="card__bottom">
+          <div>
+            <div class="card__price-label">Цена от</div>
+            <div class="card__price">515 700 ₽</div>
+            <div class="card__meter">Погонный метр — <b>30 000 ₽</b></div>
+          </div>
+
+          <button class="card__buy">Заказать</button>
+        </div>
+
+        <div class="card__footer">
+          <button class="card__like">❤ <span>57</span></button>
+
+          <a href="/calc" target="_blank" class="card__calc">
+            <span>Рассчитать стоимость</span>
+
+            <svg
+                    class="card__calc-arrow"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 14 14"
+            >
+              <path
+                      d="M4 3L8 7L4 11"
+                      stroke="#656565"
+                      stroke-width="1.5"
+                      fill="none"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox/fancybox.umd.js"></script>
   <script src="js/app.js"></script>
 
 </body>
