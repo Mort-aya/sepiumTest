@@ -1,3 +1,17 @@
+@font-face {
+  font-family: "SF UI Display";
+  src: url('/fonts/sf-ui-display-medium.woff2') format("woff2") ;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SF UI Display";
+  src: url('/fonts/sf-ui-display-bold.woff2') format("woff2") ;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
 :root {
   --gray-100: #f6f6f6;
   --gray-200: #e6e6e6;
