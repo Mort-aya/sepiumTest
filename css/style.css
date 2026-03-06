@@ -12,6 +12,7 @@
   font-style: normal;
   font-display: swap;
 }
+
 :root {
   --gray-100: #f6f6f6;
   --gray-200: #e6e6e6;
@@ -22,16 +23,24 @@
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family:"SF UI Display", -apple-system, BlinkMacSystemFont, sans-serif;
   background: #fff;
 }
 
 .listing__container {
-  padding: 2rem;
+  max-width:1100px;
+  margin:0 auto;
+
+  padding:40px 20px;
+
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+
+  gap:24px;
 }
 
 .card {
-  width: 508px;
+  width: 100%;
   border-radius: 8px;
   overflow: hidden;
   background: #fff;
@@ -39,9 +48,13 @@ body {
 
   transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
-
 .card:hover {
+  background: #ffffff;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover .card__content {
+  background: #ffffff;
 }
 
 /*  MEDIA */
@@ -164,14 +177,14 @@ body {
   padding: 6px 12px;
   border-radius: 18px;
   border: none;
-  background: #fff;
+  background:var(--gray-100);
   font-size: 14px;
   cursor: pointer;
 }
 
 .card__mod--active {
   background: var(--gray-600);
-  color: #fff;
+  color: var(--gray-100);
 }
 
 .card__bottom {
@@ -214,22 +227,43 @@ body {
 
 .card__footer {
   margin-top: 20px;
+  align-items: center;
   padding-top: 14px;
   border-top: 1px solid var(--gray-200);
   display: flex;
   justify-content: space-between;
 }
 
+/* Like  */
+
 .card__like {
-  background: #fff;
-  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
   padding: 6px 12px;
+
+  width: 68px;
+  height: 34px;
+
+  background: #f6f6f6;
+  border-radius: 18px;
   border: none;
+
   cursor: pointer;
 }
 
-.card__like--active {
-  background: var(--orange);
+.card__like-icon {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.card__like-count {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 150%;
+  color: #32312f;
+}
 /* ZOOM */
 
 .card__zoom {
@@ -261,6 +295,7 @@ body {
   height: 24px;
   flex-shrink: 0;
 }
+
 /* OVERLAY */
 
 .card__overlay {
