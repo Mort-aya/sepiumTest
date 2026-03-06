@@ -306,3 +306,36 @@ body {
 .card__calc:hover .card__calc-arrow {
   transform: translateX(3px);
 }
+
+@media (max-width:768px){
+
+  .listing__container{
+    grid-template-columns:1fr;
+    padding:20px 16px;
+  }
+
+
+  .card__buy{
+    opacity:1;
+  }
+
+  .card__arrow{
+    display:none;
+  }
+
+
+  .card__overlay{
+    display:none;
+  }
+
+
+
+  .card__title{
+    font-size:18px;
+  }
+
+  .card__price{
+    font-size:20px;
+  }
+
+}
