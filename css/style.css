@@ -230,5 +230,36 @@ body {
 
 .card__like--active {
   background: var(--orange);
+/* ZOOM */
+
+.card__zoom {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 34px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(2.5px);
+  -webkit-backdrop-filter: blur(2.5px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 4;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.card__zoom:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+.card__zoom svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
   color: #fff;
 }
