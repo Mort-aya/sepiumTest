@@ -261,5 +261,48 @@ body {
   height: 24px;
   flex-shrink: 0;
 }
+/* OVERLAY */
+
+.card__overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.5);
   color: #fff;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.card:hover .card__overlay {
+  opacity: 1;
+}
+/* Calc link */
+.card__calc {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  height: 21px;
+
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 150%;
+  color: #656565;
+
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.card__calc-arrow {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.card__calc:hover {
+  color: #32312f;
+}
+
+.card__calc:hover .card__calc-arrow {
+  transform: translateX(3px);
 }
